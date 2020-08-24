@@ -1,4 +1,4 @@
-# How to Write Papers
+# [How to Write Papers](https://github.com/aureliuszi/PACWIKI2/blob/master/PACWIKI2/educationalDocs/academic/How%20to%20Write%20Papers.docx)
 ## Writing process 
 
 From a time-management perspective, writing is the central activity of a scientist. Therefore, becoming a better writer should be a top priority during the first few years of training. Like any skill, improving in writing requires the following pre-conditions:
